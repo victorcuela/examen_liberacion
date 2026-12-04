@@ -1,0 +1,83 @@
+{
+  "nombre_refugio": "Refugio Patitas Seguras",
+  "animales": [
+    {
+      "id": "A01",
+      "nombre": "Toby",
+      "especie": "Perro",
+      "ficha_medica": {
+        "peso_kg": 14.5,
+        "vacunado": true,
+        "observaciones": [
+          "Ingreso sano"
+        ]
+      }
+    },
+    {
+      "id": "A02",
+      "nombre": "Michi",
+      "especie": "Gato",
+      "ficha_medica": {
+        "peso_kg": 4.1,
+        "vacunado": false,
+        "observaciones": [
+          "Requiere vacuna"
+        ]
+      }
+    }
+  ],
+  "cuidadores": [
+    {
+      "id": "C01",
+      "nombre": "Lucía Quispe",
+      "turno": "Mañana"
+    },
+    {
+      "id": "C02",
+      "nombre": "Carlos Mamani",
+      "turno": "Tarde"
+    }
+  ],
+  "recursos": [
+    {
+      "tipo": "alimento",
+      "id": "R01",
+      "nombre": "Croquetas Premium",
+      "cantidad": 10.0,
+      "unidad": "kg",
+      "tipo_animal": "Perro"
+    },
+    {
+      "tipo": "medicamento",
+      "id": "R02",
+      "nombre": "Antiparasitario",
+      "cantidad": 5.0,
+      "unidad": "frascos",
+      "dosis_mg": 250.0
+    }
+  ],
+  "actividades": [
+    {
+      "tipo": "alimentacion",
+      "id": "ACT01",
+      "descripcion": "Ración matinal",
+      "fecha": "2026-12-03",
+      "id_animal": "A01",
+      "id_cuidador": "C01",
+      "completada": false,
+      "id_recurso": "R01",
+      "porcion": 1.5
+    },
+    {
+      "tipo": "revision_veterinaria",
+      "id": "ACT02",
+      "descripcion": "Chequeo general y vacunación",
+      "fecha": "2026-12-03",
+      "id_animal": "A02",
+      "id_cuidador": "C02",
+      "completada": false,
+      "diagnostico": "Buen ánimo general",
+      "marcar_vacunado": true
+    }
+  ]
+}
